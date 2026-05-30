@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pyrrho - 产品经理作品集</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed-variant": "#474747",
+                      "on-primary-fixed": "#1b1b1b",
+                      "primary-fixed": "#e2e2e2",
+                      "on-secondary-fixed-variant": "#464747",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e2e2e2",
+                      "primary": "#000000",
+                      "on-error": "#ffffff",
+                      "on-primary-container": "#848484",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#dadada",
+                      "error": "#ba1a1a",
+                      "surface-bright": "#f9f9f9",
+                      "secondary": "#5e5e5e",
+                      "surface-container-high": "#e8e8e8",
+                      "on-secondary-fixed": "#1b1c1c",
+                      "on-secondary-container": "#626262",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed-variant": "#454747",
+                      "secondary-fixed-dim": "#c7c6c6",
+                      "on-error-container": "#93000a",
+                      "outline": "#7e7576",
+                      "secondary-container": "#e1dfdf",
+                      "inverse-primary": "#c6c6c6",
+                      "error-container": "#ffdad6",
+                      "primary-fixed-dim": "#c6c6c6",
+                      "secondary-fixed": "#e4e2e2",
+                      "background": "#f9f9f9",
+                      "tertiary-fixed": "#e2e2e2",
+                      "surface-tint": "#5e5e5e",
+                      "tertiary-container": "#1a1c1c",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "surface": "#f9f9f9",
+                      "on-background": "#1a1c1c",
+                      "primary-container": "#1b1b1b",
+                      "surface-container": "#eeeeee",
+                      "outline-variant": "#cfc4c5",
+                      "on-surface-variant": "#4c4546",
+                      "inverse-on-surface": "#f1f1f1",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-highest": "#e2e2e2",
+                      "surface-container-low": "#f3f3f3",
+                      "tertiary": "#000000",
+                      "on-tertiary-container": "#838484",
+                      "on-surface": "#1a1c1c",
+                      "inverse-surface": "#2f3131",
+                      "tertiary-fixed-dim": "#c6c6c6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px",
+                      "none": "0px"
+              },
+              "spacing": {
+                      "gutter": "32px",
+                      "container-max": "1280px",
+                      "margin-mobile": "24px",
+                      "stack-sm": "20px",
+                      "stack-md": "40px",
+                      "stack-xl": "120px",
+                      "margin-desktop": "64px",
+                      "stack-lg": "80px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "Inter"
+                      ],
+                      "display-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "headline-xl": [
+                              "Playfair Display"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "headline-xl-mobile": [
+                              "Playfair Display"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-xl": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-xl-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+      </style>
+</head>
+<body class="bg-background text-primary antialiased font-body-md text-body-md selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar Shared Component -->
+<nav class="fixed top-0 w-full z-50 bg-background border-b border-primary transition-all duration-300" id="topNav">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md font-bold text-primary tracking-tighter cursor-pointer active:opacity-70" href="#">
+                Pyrrho
+            </a>
+<div class="hidden md:flex items-center space-x-8 font-label-caps text-label-caps uppercase">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 cursor-pointer active:opacity-70" href="#">首页</a>
+<a class="text-secondary hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">关于</a>
+<a class="text-secondary hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">项目</a>
+<a class="text-secondary hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">联系</a>
+</div>
+<div class="flex items-center">
+<button class="text-primary hover:text-secondary transition-colors duration-300 cursor-pointer active:opacity-70 flex items-center justify-center p-2">
+<span class="material-symbols-outlined text-[24px]">psychology</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Canvas -->
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="min-h-[870px] flex flex-col justify-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pb-stack-xl relative overflow-hidden">
+<!-- Geometric Background Elements (Minimalist) -->
+<div aria-hidden="true" class="absolute inset-0 pointer-events-none opacity-20 -z-10">
+<div class="absolute top-1/4 right-1/4 w-[40vw] h-[40vw] rounded-full border border-primary"></div>
+<div class="absolute bottom-1/3 right-1/3 w-[20vw] h-[20vw] rounded-full border border-primary"></div>
+<div class="absolute top-1/2 left-0 w-full h-[1px] bg-primary transform -rotate-12"></div>
+</div>
+<div class="grid grid-cols-4 md:grid-cols-12 gap-gutter mt-stack-xl">
+<div class="col-span-4 md:col-span-9 flex flex-col justify-center">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary tracking-tight mb-stack-sm">
+                        你好，我是 Pyrrho。
+                    </h1>
+<p class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-primary max-w-[800px] leading-tight">
+                        将意图构建为有影响力的产品叙事。
+                    </p>
+</div>
+<div class="hidden md:flex col-span-3 items-end justify-end pb-8">
+<!-- Abstract representation of 'curation' -> simple geometry -->
+<div class="w-32 h-32 border-2 border-primary rounded-full flex items-center justify-center relative">
+<div class="w-2 h-2 bg-primary rounded-full absolute top-8 left-8"></div>
+<div class="w-4 h-4 border border-primary rounded-full absolute bottom-8 right-6"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Entry Points Section -->
+<section class="border-t border-primary px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Zone 1: About -->
+<div class="col-span-1 md:col-span-4 flex flex-col md:border-r md:border-surface-variant md:pr-gutter pb-stack-md md:pb-0 border-b border-surface-variant md:border-b-0 group">
+<span class="font-label-caps text-label-caps text-secondary uppercase mb-6 tracking-widest">01</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">关于我</h2>
+<p class="font-body-md text-body-md text-secondary mb-8 flex-grow">
+                        我实践背后的哲学。理解用户同理心、商业可行性和结构美学之间微妙的平衡。
+                    </p>
+<div>
+<a class="inline-flex items-center border border-primary px-8 py-4 bg-on-primary text-primary hover:bg-primary hover:text-on-primary transition-colors duration-300 font-body-md font-bold uppercase text-[14px]" href="#">
+                            阅读宣言
+                            <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Zone 2: Portfolio -->
+<div class="col-span-1 md:col-span-4 flex flex-col md:border-r md:border-surface-variant md:px-gutter pb-stack-md md:pb-0 pt-stack-md md:pt-0 border-b border-surface-variant md:border-b-0 group">
+<span class="font-label-caps text-label-caps text-secondary uppercase mb-6 tracking-widest">02</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">作品集</h2>
+<p class="font-body-md text-body-md text-secondary mb-8 flex-grow">
+                        在混沌中展现清晰的精选作品。深入复杂的问题空间，以及为解决它们而构建的优雅方案。
+                    </p>
+<div>
+<a class="inline-flex items-center bg-primary text-on-primary border border-primary px-8 py-4 hover:bg-on-primary hover:text-primary transition-colors duration-300 font-body-md font-bold uppercase text-[14px]" href="#">
+                            查看案例研究
+                            <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Zone 3: Contact -->
+<div class="col-span-1 md:col-span-4 flex flex-col md:pl-gutter pt-stack-md md:pt-0 group">
+<span class="font-label-caps text-label-caps text-secondary uppercase mb-6 tracking-widest">03</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">联系我</h2>
+<p class="font-body-md text-body-md text-secondary mb-8 flex-grow">
+                        随时欢迎交流。无论是结构性挑战还是概念性讨论，让我们一起构建一些有意图的东西。
+                    </p>
+<div>
+<a class="inline-flex items-center border-b border-primary pb-1 text-primary hover:text-secondary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-widest" href="#">
+                            发起对话
+                        </a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="bg-background w-full py-stack-md border-t border-primary mt-stack-xl">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto items-center">
+<div class="col-span-1 md:col-span-4">
+<span class="font-label-caps text-label-caps text-primary uppercase">Pyrrho</span>
+</div>
+<div class="col-span-1 md:col-span-4 flex flex-wrap gap-6 font-label-caps text-label-caps uppercase">
+<a class="text-secondary hover:text-primary underline transition-all inline-block hover:-translate-y-1" href="#">邮件</a>
+<a class="text-secondary hover:text-primary underline transition-all inline-block hover:-translate-y-1" href="#">GitHub</a>
+<a class="text-secondary hover:text-primary underline transition-all inline-block hover:-translate-y-1" href="#">小红书</a>
+<a class="text-secondary hover:text-primary underline transition-all inline-block hover:-translate-y-1" href="#">回到顶部</a>
+</div>
+<div class="col-span-1 md:col-span-4 text-left md:text-right">
+<p class="font-body-md text-body-md text-secondary text-sm">
+                    © 2024 Pyrrho。有意图地设计。
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll interaction for TopNav
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('topNav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+                nav.classList.replace('h-20', 'h-16');
+            } else {
+                nav.classList.remove('shadow-sm');
+                nav.classList.replace('h-16', 'h-20');
+            }
+        });
+    </script>
+</body></html>

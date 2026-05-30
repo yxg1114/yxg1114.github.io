@@ -1,0 +1,215 @@
+/* Contact Page Styles */
+
+.contact-page {
+  padding-top: 70px;
+}
+
+/* Header */
+.contact-header {
+  padding: 4rem 0 2rem;
+}
+
+.contact-title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 1.5rem;
+}
+
+.contact-subtitle {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--foreground);
+  max-width: 600px;
+}
+
+/* Contact Grid */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  margin-top: 3rem;
+}
+
+@media (min-width: 1024px) {
+  .contact-grid {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 5rem;
+  }
+}
+
+/* Contact Form */
+.contact-form-section {
+  width: 100%;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.form-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--foreground);
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 0.75rem 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--foreground);
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid var(--foreground);
+  transition: border-width 0.1s ease;
+  outline: none;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: var(--muted-foreground);
+  font-style: italic;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-bottom-width: 4px;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Submit Button */
+.submit-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 2rem;
+  background-color: var(--foreground);
+  color: var(--background);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border: 2px solid var(--foreground);
+  transition: all 0.1s ease;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.submit-button:hover {
+  background-color: transparent;
+  color: var(--foreground);
+}
+
+.submit-button:focus-visible {
+  outline: 3px solid var(--foreground);
+  outline-offset: 3px;
+}
+
+.submit-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Contact Methods */
+.contact-methods-section {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.methods-heading {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-method {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-light);
+  transition: all 0.1s ease;
+  color: var(--foreground);
+}
+
+.contact-method:hover {
+  border-bottom-color: var(--foreground);
+  border-bottom-width: 2px;
+  padding-bottom: calc(1rem - 1px);
+}
+
+.contact-method:focus-visible {
+  outline: 2px solid var(--foreground);
+  outline-offset: 4px;
+}
+
+.method-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted-foreground);
+}
+
+.method-value {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* WeChat Section */
+.wechat-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 2rem;
+  border-top: 2px solid var(--foreground);
+}
+
+.wechat-heading {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.wechat-qr-placeholder {
+  width: 200px;
+  height: 200px;
+  background-color: var(--muted);
+  border: 2px solid var(--foreground);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  text-align: center;
+  padding: 1rem;
+}
+
+@media (max-width: 1023px) {
+  .wechat-qr-placeholder {
+    width: 150px;
+    height: 150px;
+  }
+}

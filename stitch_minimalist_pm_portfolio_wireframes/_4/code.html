@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>项目 - Pyrrho Portfolio</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#474747",
+                        "on-primary-fixed": "#1b1b1b",
+                        "primary-fixed": "#e2e2e2",
+                        "on-secondary-fixed-variant": "#464747",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e2e2e2",
+                        "primary": "#000000",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#848484",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#f9f9f9",
+                        "secondary": "#5e5e5e",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "on-secondary-container": "#626262",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "secondary-fixed-dim": "#c7c6c6",
+                        "on-error-container": "#93000a",
+                        "outline": "#7e7576",
+                        "secondary-container": "#e1dfdf",
+                        "inverse-primary": "#c6c6c6",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "secondary-fixed": "#e4e2e2",
+                        "background": "#f9f9f9",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-tint": "#5e5e5e",
+                        "tertiary-container": "#1a1c1c",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface": "#f9f9f9",
+                        "on-background": "#1a1c1c",
+                        "primary-container": "#1b1b1b",
+                        "surface-container": "#eeeeee",
+                        "outline-variant": "#cfc4c5",
+                        "on-surface-variant": "#4c4546",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container-low": "#f3f3f3",
+                        "tertiary": "#000000",
+                        "on-tertiary-container": "#838484",
+                        "on-surface": "#1a1c1c",
+                        "inverse-surface": "#2f3131",
+                        "tertiary-fixed-dim": "#c6c6c6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "32px",
+                        "container-max": "1280px",
+                        "margin-mobile": "24px",
+                        "stack-sm": "20px",
+                        "stack-md": "40px",
+                        "stack-xl": "120px",
+                        "margin-desktop": "64px",
+                        "stack-lg": "80px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-sm": ["Inter"],
+                        "headline-xl": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-xl-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["48px", { "lineHeight": "1.1", "fontWeight": "600" }],
+                        "label-sm": ["13px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "display-lg": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-xl-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar Shared Component -->
+<nav class="fixed top-0 w-full z-50 bg-background border-b border-primary">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Brand -->
+<a class="font-headline-md text-headline-md font-bold text-primary tracking-tighter" href="#">
+                Pyrrho
+            </a>
+<!-- Navigation Links -->
+<ul class="hidden md:flex gap-gutter items-center font-label-caps text-label-caps">
+<li>
+<a class="text-secondary hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">
+                        首页
+                    </a>
+</li>
+<li>
+<a class="text-secondary hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">
+                        关于
+                    </a>
+</li>
+<li>
+<!-- Active State Logic Applied Here -->
+<a class="text-primary font-bold border-b-2 border-primary pb-1 cursor-pointer active:opacity-70" href="#">
+                        项目
+                    </a>
+</li>
+<li>
+<a class="text-secondary hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">
+                        联系
+                    </a>
+</li>
+</ul>
+<!-- Trailing Action -->
+<div class="flex items-center">
+<span class="material-symbols-outlined text-primary cursor-pointer active:opacity-70 hover:text-secondary transition-colors duration-300" data-icon="psychology">
+                    psychology
+                </span>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[120px] pb-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<!-- Header Section -->
+<header class="mb-stack-lg max-w-3xl">
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary mb-stack-sm">
+                精选作品
+            </h1>
+<p class="font-body-lg text-body-lg text-secondary">
+                精选的产品案例研究，展示了战略一致性、严谨的执行力和有意的设计。探索用户需求与商业可行性的交集。
+            </p>
+</header>
+<!-- Projects Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Project Card 1 -->
+<article class="group border border-surface-variant p-stack-sm flex flex-col gap-stack-sm hover:border-primary transition-colors duration-300 cursor-pointer">
+<div class="w-full aspect-[4/3] bg-surface-container border border-surface-variant flex items-center justify-center">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest text-center px-4">
+                        [项目封面占位图]
+                    </span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="font-headline-md text-headline-md text-primary">算法策展</h2>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">
+                        重新设计发现信息流，以平衡参与度指标与长期用户健康和内容多样性。
+                    </p>
+</div>
+</article>
+<!-- Project Card 2 -->
+<article class="group border border-surface-variant p-stack-sm flex flex-col gap-stack-sm hover:border-primary transition-colors duration-300 cursor-pointer">
+<div class="w-full aspect-[4/3] bg-surface-container border border-surface-variant flex items-center justify-center">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest text-center px-4">
+                        [项目封面占位图]
+                    </span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="font-headline-md text-headline-md text-primary">金融科技入驻体验</h2>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">
+                        通过渐进式披露简化 KYC 流程，使首日激活率提高 40%。
+                    </p>
+</div>
+</article>
+<!-- Project Card 3 -->
+<article class="group border border-surface-variant p-stack-sm flex flex-col gap-stack-sm hover:border-primary transition-colors duration-300 cursor-pointer">
+<div class="w-full aspect-[4/3] bg-surface-container border border-surface-variant flex items-center justify-center">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest text-center px-4">
+                        [项目封面占位图]
+                    </span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="font-headline-md text-headline-md text-primary">B2B SaaS 平台</h2>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">
+                        将分散的企业工具整合到统一的模块化工作空间架构中，供中型市场团队使用。
+                    </p>
+</div>
+</article>
+<!-- Project Card 4 -->
+<article class="group border border-surface-variant p-stack-sm flex flex-col gap-stack-sm hover:border-primary transition-colors duration-300 cursor-pointer">
+<div class="w-full aspect-[4/3] bg-surface-container border border-surface-variant flex items-center justify-center">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest text-center px-4">
+                        [项目封面占位图]
+                    </span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="font-headline-md text-headline-md text-primary">创作者生态系统</h2>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">
+                        开发盈利基础，赋予独立创作者权力，同时建立可持续的平台收入。
+                    </p>
+</div>
+</article>
+<!-- Project Card 5 -->
+<article class="group border border-surface-variant p-stack-sm flex flex-col gap-stack-sm hover:border-primary transition-colors duration-300 cursor-pointer">
+<div class="w-full aspect-[4/3] bg-surface-container border border-surface-variant flex items-center justify-center">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest text-center px-4">
+                        [项目封面占位图]
+                    </span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="font-headline-md text-headline-md text-primary">物流路线 UI</h2>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">
+                        将复杂的算法约束抽象为供调度操作员使用的直观视觉控制。
+                    </p>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer Shared Component -->
+<footer class="w-full py-stack-md bg-background border-t border-primary">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto items-center">
+<!-- Brand / Copyright -->
+<div class="md:col-span-6 flex flex-col gap-2">
+<span class="font-label-caps text-label-caps text-primary">
+                    Pyrrho
+                </span>
+<p class="font-body-md text-body-md text-secondary">
+                    © 2024 Pyrrho. 有意境的设计。
+                </p>
+</div>
+<!-- Links -->
+<div class="md:col-span-6 flex flex-wrap gap-stack-sm md:justify-end font-label-caps text-label-caps">
+<a class="text-secondary hover:text-primary hover:underline transition-all inline-block hover:-translate-y-1" href="#">
+                    邮箱
+                </a>
+<a class="text-secondary hover:text-primary hover:underline transition-all inline-block hover:-translate-y-1" href="#">
+                    GitHub
+                </a>
+<a class="text-secondary hover:text-primary hover:underline transition-all inline-block hover:-translate-y-1" href="#">
+                    小红书
+                </a>
+<a class="text-secondary hover:text-primary hover:underline transition-all inline-block hover:-translate-y-1" href="#">
+                    回到顶部
+                </a>
+</div>
+</div>
+</footer>
+</body></html>

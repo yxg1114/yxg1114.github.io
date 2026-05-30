@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pyrrho - 关于</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed-variant": "#474747",
+                      "on-primary-fixed": "#1b1b1b",
+                      "primary-fixed": "#e2e2e2",
+                      "on-secondary-fixed-variant": "#464747",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e2e2e2",
+                      "primary": "#000000",
+                      "on-error": "#ffffff",
+                      "on-primary-container": "#848484",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#dadada",
+                      "error": "#ba1a1a",
+                      "surface-bright": "#f9f9f9",
+                      "secondary": "#5e5e5e",
+                      "surface-container-high": "#e8e8e8",
+                      "on-secondary-fixed": "#1b1c1c",
+                      "on-secondary-container": "#626262",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed-variant": "#454747",
+                      "secondary-fixed-dim": "#c7c6c6",
+                      "on-error-container": "#93000a",
+                      "outline": "#7e7576",
+                      "secondary-container": "#e1dfdf",
+                      "inverse-primary": "#c6c6c6",
+                      "error-container": "#ffdad6",
+                      "primary-fixed-dim": "#c6c6c6",
+                      "secondary-fixed": "#e4e2e2",
+                      "background": "#f9f9f9",
+                      "tertiary-fixed": "#e2e2e2",
+                      "surface-tint": "#5e5e5e",
+                      "tertiary-container": "#1a1c1c",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "surface": "#f9f9f9",
+                      "on-background": "#1a1c1c",
+                      "primary-container": "#1b1b1b",
+                      "surface-container": "#eeeeee",
+                      "outline-variant": "#cfc4c5",
+                      "on-surface-variant": "#4c4546",
+                      "inverse-on-surface": "#f1f1f1",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-highest": "#e2e2e2",
+                      "surface-container-low": "#f3f3f3",
+                      "tertiary": "#000000",
+                      "on-tertiary-container": "#838484",
+                      "on-surface": "#1a1c1c",
+                      "inverse-surface": "#2f3131",
+                      "tertiary-fixed-dim": "#c6c6c6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "32px",
+                      "container-max": "1280px",
+                      "margin-mobile": "24px",
+                      "stack-sm": "20px",
+                      "stack-md": "40px",
+                      "stack-xl": "120px",
+                      "margin-desktop": "64px",
+                      "stack-lg": "80px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "display-lg-mobile": ["Playfair Display"],
+                      "label-sm": ["Inter"],
+                      "headline-xl": ["Playfair Display"],
+                      "body-lg": ["Inter"],
+                      "headline-md": ["Playfair Display"],
+                      "display-lg": ["Playfair Display"],
+                      "headline-xl-mobile": ["Playfair Display"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "display-lg-mobile": ["48px", {"lineHeight": "1.1", "fontWeight": "600"}],
+                      "label-sm": ["13px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                      "headline-xl": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                      "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "headline-xl-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .placeholder-box {
+            border: 1px solid #E5E5E5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: transparent;
+        }
+        .placeholder-pm {
+            background-color: #F5F5F5;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col pt-20">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 border-b border-primary bg-background">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md font-bold text-primary tracking-tighter" href="#">Pyrrho</a>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">首页</a>
+<a class="font-label-caps text-label-caps text-primary font-bold border-b-2 border-primary pb-1 cursor-pointer active:opacity-70" href="#">关于</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">项目</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">联系</a>
+</nav>
+<div class="flex items-center gap-4">
+<button aria-label="Settings" class="text-primary hover:text-secondary transition-colors cursor-pointer">
+<span class="material-symbols-outlined">psychology</span>
+</button>
+<button aria-label="Menu" class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-xl gap-stack-xl">
+<!-- Hero Section: Elevator Pitch & Photo -->
+<section class="w-full grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<!-- Elevator Pitch -->
+<div class="md:col-span-7 flex flex-col gap-stack-md order-2 md:order-1">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary">
+                    复杂产品的策展人。
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    我是一名产品经理，致力于在混乱中寻找清晰。我的方法论根植于意图驱动，不将任何功能视为孤立的任务，而是将其作为产品宏大叙事中的关键章节。我在抽象的战略愿景与具体的工程执行之间架起桥梁，确保每一个决策都服务于明确的目标，并符合最高标准的用户体验。
+                </p>
+<div class="pt-4">
+<button class="bg-primary text-on-primary font-body-md text-body-md font-bold px-8 py-4 rounded-none hover:bg-on-primary hover:text-primary border border-primary transition-colors duration-300 flex items-center gap-2 w-fit">
+<span class="material-symbols-outlined text-[20px]">download</span>
+                        下载简历 (PDF)
+                    </button>
+</div>
+</div>
+<!-- Profile Photo Placeholder -->
+<div class="md:col-span-5 flex justify-center md:justify-end order-1 md:order-2 w-full">
+<div class="placeholder-box w-full max-w-[400px] aspect-[4/5] p-8 flex flex-col gap-4 text-center">
+<span class="material-symbols-outlined text-[48px] text-secondary">portrait</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase">[Profile Photo - Professional Portrait Placeholder]</span>
+</div>
+</div>
+</section>
+<!-- Methodology Section -->
+<section class="w-full flex flex-col gap-stack-md pt-stack-xl border-t border-[#E5E5E5]">
+<div class="md:col-span-12">
+<h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-primary mb-stack-sm">
+                    我如何思考产品设计
+                </h2>
+<p class="font-body-md text-body-md text-secondary max-w-3xl mb-stack-lg">
+                    一种由做减法、结构化和语义清晰度定义的方法论。
+                </p>
+</div>
+<!-- Bento Grid / List -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-y-0 border-t border-[#E5E5E5]">
+<!-- Point 1 -->
+<div class="md:col-span-12 grid grid-cols-1 md:grid-cols-12 gap-gutter py-stack-md border-b border-[#E5E5E5] group">
+<div class="md:col-span-4">
+<h3 class="font-headline-md text-headline-md text-primary">意图优先</h3>
+</div>
+<div class="md:col-span-8">
+<p class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">
+                            每一个功能都必须证明其存在的合理性。我提倡无情的优先级排序，削减无关的元素，以确保核心价值主张不受影响。少即是多，精益求精。
+                        </p>
+</div>
+</div>
+<!-- Point 2 -->
+<div class="md:col-span-12 grid grid-cols-1 md:grid-cols-12 gap-gutter py-stack-md border-b border-[#E5E5E5] group">
+<div class="md:col-span-4">
+<h3 class="font-headline-md text-headline-md text-primary">叙事架构</h3>
+</div>
+<div class="md:col-span-8">
+<p class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">
+                            产品是用户正在浏览的一个故事。我像构建编辑的故事情节一样构建产品路线图和用户旅程，确保从最初的新手引导到高级的精通使用，都具有逻辑性、引人入胜的流程。
+                        </p>
+</div>
+</div>
+<!-- Point 3 -->
+<div class="md:col-span-12 grid grid-cols-1 md:grid-cols-12 gap-gutter py-stack-md border-b border-[#E5E5E5] group">
+<div class="md:col-span-4">
+<h3 class="font-headline-md text-headline-md text-primary">系统性思维</h3>
+</div>
+<div class="md:col-span-8">
+<p class="font-body-md text-body-md text-on-surface-variant group-hover:text-primary transition-colors">
+                            我不设计孤立的屏幕；我设计语义系统。通过建立清晰的视觉和功能标记，我确保跨复杂平台的可扩展性和一致性。
+                        </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-md border-t border-primary bg-background mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto items-center">
+<!-- Brand & Copyright -->
+<div class="md:col-span-4 flex flex-col gap-2">
+<span class="font-label-caps text-label-caps text-primary">Pyrrho</span>
+<span class="font-body-md text-body-md text-secondary">© 2024 Pyrrho. 以意图驱动设计。</span>
+</div>
+<!-- Links -->
+<div class="md:col-span-8 flex flex-wrap justify-start md:justify-end gap-8">
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary hover:underline transition-all inline-block hover:-translate-y-1" href="#">Email</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary hover:underline transition-all inline-block hover:-translate-y-1" href="#">GitHub</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary hover:underline transition-all inline-block hover:-translate-y-1" href="#">Xiaohongshu</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary hover:underline transition-all inline-block hover:-translate-y-1" href="#">回到顶部</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,300 @@
+/* Project Detail Page Styles */
+
+.project-detail-page {
+  padding-top: 70px;
+}
+
+/* Back Button */
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--foreground);
+  margin: 2rem 0;
+  transition: opacity 0.1s ease;
+}
+
+.back-button:hover {
+  opacity: 0.6;
+}
+
+.back-button:focus-visible {
+  outline: 2px solid var(--foreground);
+  outline-offset: 4px;
+}
+
+/* Hero Section */
+.project-hero {
+  padding: 2rem 0;
+}
+
+.project-detail-title {
+  font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  max-width: 900px;
+}
+
+/* Hero Image */
+.project-hero-image-section {
+  padding: 2rem 0 4rem;
+}
+
+.project-hero-image {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background-color: var(--muted);
+  border: 2px solid var(--foreground);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: var(--muted-foreground);
+}
+
+/* Project Sections */
+.project-section {
+  padding: 3rem 0;
+}
+
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  margin-bottom: 1rem;
+}
+
+.section-heading {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+}
+
+/* Two Column Grid */
+.two-column-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .two-column-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.column-heading {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.column p {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Role Section */
+.role-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.role-info {
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.responsibilities-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.responsibilities-list li {
+  font-size: 1rem;
+  padding-left: 1.5rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+.responsibilities-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+}
+
+/* Approach Phases */
+.approach-phases {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+@media (min-width: 768px) {
+  .approach-phases {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+}
+
+.phase-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem;
+  border: 2px solid var(--foreground);
+  background-color: var(--background);
+}
+
+.phase-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.phase-description {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Deliverables Grid */
+.deliverables-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .deliverables-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .deliverables-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.deliverable-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.deliverable-placeholder {
+  width: 100%;
+  aspect-ratio: 4/3;
+  background-color: var(--muted);
+  border: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  text-align: center;
+  padding: 1rem;
+}
+
+.deliverable-type {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Outcomes Section */
+.outcomes-metrics {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .outcomes-metrics {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+  }
+}
+
+.metric-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 2rem 0;
+  border-top: 3px solid var(--background);
+}
+
+.metric-value {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--background);
+}
+
+.metric-label {
+  font-size: 1.125rem;
+  color: var(--background);
+  opacity: 0.9;
+}
+
+/* Reflection Box */
+.reflection-box {
+  background-color: var(--background);
+  color: var(--foreground);
+  padding: 2.5rem;
+  border: 2px solid var(--background);
+}
+
+.reflection-box p {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Inverted Section Texture */
+.section-inverted {
+  position: relative;
+  background-color: var(--foreground);
+  color: var(--background);
+}
+
+.section-inverted::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 1px,
+    rgba(255, 255, 255, 0.03) 1px,
+    rgba(255, 255, 255, 0.03) 2px
+  );
+  background-size: 4px 100%;
+  pointer-events: none;
+}

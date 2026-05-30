@@ -1,0 +1,160 @@
+/* Home Page Styles */
+
+.home-page {
+  padding-top: 70px;
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 4rem 0;
+}
+
+/* Hero background with 30% opacity */
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('../assets/hero-background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.3;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  width: 100%;
+}
+
+/* Hero text */
+.hero-text {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--foreground);
+}
+
+.hero-title {
+  font-size: clamp(1.25rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.hero-subtitle {
+  font-size: clamp(0.5625rem, 1.5vw, 0.75rem);
+  font-weight: 400;
+  color: var(--foreground);
+  line-height: 1.5;
+  max-width: 700px;
+}
+
+/* Entry Cards Section */
+.entry-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+@media (min-width: 768px) {
+  .entry-cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+.entry-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem 0;
+}
+
+.entry-card-number {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  letter-spacing: 0.05em;
+}
+
+.entry-card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.entry-card-description {
+  font-size: 0.7rem;
+  line-height: 1.6;
+  color: var(--foreground);
+  margin: 0;
+  flex: 1;
+}
+
+/* Entry Card Buttons */
+.entry-card-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 0.1s ease;
+  width: fit-content;
+}
+
+.entry-card-button-outline {
+  border: 2px solid var(--foreground);
+  background-color: transparent;
+  color: var(--foreground);
+}
+
+.entry-card-button-outline:hover {
+  background-color: var(--foreground);
+  color: var(--background);
+}
+
+.entry-card-button-filled {
+  border: 2px solid var(--foreground);
+  background-color: var(--foreground);
+  color: var(--background);
+}
+
+.entry-card-button-filled:hover {
+  background-color: transparent;
+  color: var(--foreground);
+}
+
+.entry-card-button-text {
+  border: none;
+  background-color: transparent;
+  color: var(--foreground);
+  padding-left: 0;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.entry-card-button-text:hover {
+  text-decoration-thickness: 2px;
+  opacity: 0.7;
+}
+
+.entry-card-button:focus-visible {
+  outline: 3px solid var(--foreground);
+  outline-offset: 3px;
+}

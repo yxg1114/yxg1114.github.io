@@ -1,0 +1,69 @@
+/* Footer Styles */
+
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 3rem 0;
+  margin-top: auto;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* Brand */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-logo {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.footer-copyright {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+/* Links */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .footer-links {
+    gap: 2rem;
+  }
+}
+
+.footer-link {
+  font-size: 0.875rem;
+  color: var(--foreground);
+  transition: opacity 0.1s ease;
+  position: relative;
+}
+
+.footer-link:hover {
+  opacity: 0.6;
+}
+
+.footer-link:focus-visible {
+  outline: 2px solid var(--foreground);
+  outline-offset: 4px;
+}
