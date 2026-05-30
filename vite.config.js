@@ -5,7 +5,8 @@ export default defineConfig({
   plugins: [react()],
   base: '/',
   build: {
-    outDir: 'docs'
+    outDir: 'docs',
+    emptyOutDir: true
   },
   server: {
     port: 3000,
